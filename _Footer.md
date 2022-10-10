@@ -1,0 +1,1 @@
+Cyan cells divide, black cells die, read cells exit
